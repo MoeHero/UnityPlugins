@@ -1,0 +1,16 @@
+{
+  "windowTitle": "Quick Material Swap",
+  "language": "Language:",
+  "rootObject": "Root Object:",
+  "byMaterials": "By Materials",
+  "byGameObjects": "By GameObjects",
+  "materials": "Materials",
+  "gameObjects": "GameObjects",
+  "materialViewHelp": "Changing a material will automatically update all GameObjects using that material.",
+  "gameObjectViewHelp": "Changing a material only affects the corresponding GameObject.",
+  "selectObjectHelp": "Please select a GameObject first.",
+  "swapMode": "Swap Mode:",
+  "swapModeNone": "None",
+  "swapModeSameFolder": "Same Folder",
+  "swapModeSiblingFolder": "Sibling Folder"
+}

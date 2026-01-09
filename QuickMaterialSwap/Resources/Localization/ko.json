@@ -1,0 +1,16 @@
+{
+  "windowTitle": "빠른 머티리얼 교체",
+  "language": "언어：",
+  "rootObject": "루트 오브젝트：",
+  "byMaterials": "머티리얼 별",
+  "byGameObjects": "게임 오브젝트 별",
+  "materials": "머티리얼",
+  "gameObjects": "게임 오브젝트",
+  "materialViewHelp": "머티리얼을 변경하면 해당 머티리얼을 사용하는 모든 게임 오브젝트가 자동으로 업데이트됩니다.",
+  "gameObjectViewHelp": "머티리얼 변경은 해당 게임 오브젝트에만 영향을 미칩니다.",
+  "selectObjectHelp": "먼저 게임 오브젝트를 선택하십시오.",
+  "swapMode": "스왑 모드：",
+  "swapModeNone": "없음",
+  "swapModeSameFolder": "동일 폴더",
+  "swapModeSiblingFolder": "형제 폴더"
+}

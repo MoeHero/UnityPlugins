@@ -1,0 +1,16 @@
+{
+  "name": "MoeGarden.Common.Editor",
+  "version": "1.0.0",
+  "references": [],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "customSchemas": []
+}

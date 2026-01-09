@@ -1,0 +1,14 @@
+{
+  "name": "com.moegarden.quick-material-swap",
+  "version": "1.0.0",
+  "description": "Unity Editor script to make changing materials on an object and its children much quicker.",
+  "displayName": "Quick Material Swap",
+  "unity": "2022.3",
+  "dependencies": {
+    "moegarden.common": "1.0.0"
+  },
+  "author": {
+    "name": "MoeHero",
+    "url": "https://github.com/MoeHero"
+  }
+}

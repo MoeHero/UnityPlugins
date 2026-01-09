@@ -1,0 +1,16 @@
+{
+  "windowTitle": "マテリアル高速切替",
+  "language": "言語：",
+  "rootObject": "ルートオブジェクト：",
+  "byMaterials": "マテリアル別",
+  "byGameObjects": "ゲームオブジェクト別",
+  "materials": "マテリアル",
+  "gameObjects": "ゲームオブジェクト",
+  "materialViewHelp": "マテリアルを変更すると、そのマテリアルを使用するすべてのゲームオブジェクトが自動的に更新されます。",
+  "gameObjectViewHelp": "マテリアルの変更は、対応するゲームオブジェクトにのみ影響します。",
+  "selectObjectHelp": "まずゲームオブジェクトを選択してください。",
+  "swapMode": "スワップモード：",
+  "swapModeNone": "なし",
+  "swapModeSameFolder": "同じフォルダ",
+  "swapModeSiblingFolder": "兄弟フォルダ"
+}

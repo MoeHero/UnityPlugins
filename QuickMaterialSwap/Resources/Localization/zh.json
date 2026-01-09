@@ -1,0 +1,16 @@
+{
+  "windowTitle": "快速材质更换",
+  "language": "语言：",
+  "rootObject": "根对象：",
+  "byMaterials": "按材质",
+  "byGameObjects": "按游戏对象",
+  "materials": "材质",
+  "gameObjects": "游戏对象",
+  "materialViewHelp": "更改材质将自动更新所有使用该材质的游戏对象。",
+  "gameObjectViewHelp": "更改材质仅影响对应的游戏对象。",
+  "selectObjectHelp": "请先选择一个游戏对象。",
+  "swapMode": "切换模式：",
+  "swapModeNone": "无",
+  "swapModeSameFolder": "同文件夹",
+  "swapModeSiblingFolder": "相邻文件夹"
+}

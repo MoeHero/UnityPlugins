@@ -1,0 +1,11 @@
+{
+  "name": "com.moegarden.common",
+  "version": "1.0.0",
+  "displayName": "MoeGarden Common",
+  "description": "Common utilities and components for MoeGarden Unity projects.",
+  "unity": "2022.3",
+  "author": {
+    "name": "MoeHero",
+    "url": "https://github.com/MoeHero"
+  }
+}

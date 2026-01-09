@@ -1,0 +1,18 @@
+{
+  "name": "MoeGarden.QuickMaterialSwap.Editor",
+  "version": "1.0.0",
+  "references": [
+    "GUID:dab4f0bd11608584785bea5900ea77f2"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "customSchemas": []
+}
